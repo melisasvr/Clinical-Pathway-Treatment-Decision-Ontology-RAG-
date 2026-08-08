@@ -1,0 +1,5 @@
+Community-acquired pneumonia (CAP) typically presents with cough (often productive), fever, pleuritic chest pain, and dyspnea. Severity assessment tools help determine whether a patient can be managed as an outpatient or requires hospitalization.
+
+Per the ATS/IDSA 2023 guideline, outpatient treatment for previously healthy patients without comorbidities typically starts with amoxicillin or doxycycline as first-line options. Azithromycin alone is used more cautiously as first-line therapy in many regions due to rising macrolide resistance among common respiratory pathogens, though it retains a role in combination regimens. Patients allergic to penicillin should be switched to an alternative drug class such as doxycycline rather than another beta-lactam.
+
+For patients requiring inpatient, non-ICU admission, a combination of ceftriaxone plus azithromycin is a common first-line regimen, covering both typical and atypical pathogens.

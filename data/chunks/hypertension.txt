@@ -1,0 +1,5 @@
+Hypertension is frequently asymptomatic, which is why it is often called a "silent" condition, but some patients report headache or dizziness, particularly at very high blood pressure readings.
+
+According to the ACC/AHA 2023 hypertension guideline update, first-line pharmacologic options include ACE inhibitors, thiazide diuretics, and calcium channel blockers. ACE inhibitors are often preferred in patients who also have diabetes or chronic kidney disease due to their renal-protective effects, but they are contraindicated in pregnancy due to teratogenic risk, and should be avoided in patients with bilateral renal artery stenosis because they can precipitate acute kidney injury. Thiazide diuretics are frequently favored as initial therapy, with particular evidence of benefit in Black patients per guideline recommendations.
+
+Beta blockers are generally not considered first-line therapy for uncomplicated hypertension, but are appropriate when a compelling indication exists, such as a recent myocardial infarction or certain arrhythmias.

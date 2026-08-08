@@ -1,0 +1,25 @@
+node_id,alias
+T2DM,type 2 diabetes
+T2DM,diabetes mellitus type 2
+T2DM,type ii diabetes
+T2DM,t2d
+CAP,community-acquired pneumonia
+CAP,community acquired pneumonia
+CAP,pneumonia
+Hypertension,high blood pressure
+Hypertension,htn
+GLP1_Agonist,glp-1 agonist
+GLP1_Agonist,glp1 agonist
+SGLT2_Inhibitor,sglt2 inhibitor
+SGLT2_Inhibitor,sglt-2 inhibitor
+ACE_Inhibitor,ace inhibitor
+ACE_Inhibitor,ace-inhibitor
+RenalImpairment,kidney disease
+RenalImpairment,renal impairment
+RenalImpairment,ckd
+RenalImpairment,chronic kidney disease
+RecurrentUTI,recurrent uti
+RecurrentUTI,urinary tract infection
+BilateralRenalArteryStenosis,renal artery stenosis
+PenicillinAllergy,penicillin allergy
+PenicillinAllergy,allergic to penicillin

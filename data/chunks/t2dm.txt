@@ -1,0 +1,5 @@
+Type 2 Diabetes Mellitus (T2DM) is a chronic condition characterized by insulin resistance and relative insulin deficiency, leading to elevated blood glucose levels. Common presenting symptoms include polyuria, polydipsia, fatigue, and blurred vision, though many patients are asymptomatic at diagnosis and identified through routine screening.
+
+Per the ADA 2024 Standards of Care, metformin remains the preferred first-line pharmacologic therapy for most patients with T2DM, given its efficacy, low cost, and favorable safety profile. Metformin should be used cautiously or avoided in patients with significant renal impairment (eGFR < 30 mL/min/1.73m2) due to a small risk of lactic acidosis.
+
+For patients with established cardiovascular disease, heart failure, or chronic kidney disease, GLP-1 receptor agonists or SGLT2 inhibitors are often favored as second-line or even initial add-on therapy because of their demonstrated cardiovascular and renal benefits, independent of glycemic control. Insulin therapy is typically reserved for patients with very elevated HbA1c at diagnosis, or when oral/injectable non-insulin therapies fail to achieve glycemic targets.

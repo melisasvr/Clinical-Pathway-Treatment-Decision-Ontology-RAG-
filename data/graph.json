@@ -1,0 +1,414 @@
+{
+  "directed": true,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "type": "Condition",
+      "label": "T2DM",
+      "id": "T2DM"
+    },
+    {
+      "type": "Symptom",
+      "label": "Polyuria",
+      "id": "Polyuria"
+    },
+    {
+      "type": "Symptom",
+      "label": "Polydipsia",
+      "id": "Polydipsia"
+    },
+    {
+      "type": "Symptom",
+      "label": "Fatigue",
+      "id": "Fatigue"
+    },
+    {
+      "type": "Symptom",
+      "label": "BlurredVision",
+      "id": "BlurredVision"
+    },
+    {
+      "type": "Treatment",
+      "label": "Metformin",
+      "id": "Metformin"
+    },
+    {
+      "type": "Treatment",
+      "label": "GLP1 Agonist",
+      "id": "GLP1_Agonist"
+    },
+    {
+      "type": "Treatment",
+      "label": "SGLT2 Inhibitor",
+      "id": "SGLT2_Inhibitor"
+    },
+    {
+      "type": "Treatment",
+      "label": "Insulin",
+      "id": "Insulin"
+    },
+    {
+      "type": "PatientFactor",
+      "label": "RenalImpairment",
+      "id": "RenalImpairment"
+    },
+    {
+      "type": "Guideline",
+      "label": "ADA2024",
+      "id": "ADA2024"
+    },
+    {
+      "type": "PatientFactor",
+      "label": "RecurrentUTI",
+      "id": "RecurrentUTI"
+    },
+    {
+      "type": "Condition",
+      "label": "Hypertension",
+      "id": "Hypertension"
+    },
+    {
+      "type": "Symptom",
+      "label": "Headache",
+      "id": "Headache"
+    },
+    {
+      "type": "Symptom",
+      "label": "Dizziness",
+      "id": "Dizziness"
+    },
+    {
+      "type": "Treatment",
+      "label": "ACE Inhibitor",
+      "id": "ACE_Inhibitor"
+    },
+    {
+      "type": "Treatment",
+      "label": "Thiazide Diuretic",
+      "id": "Thiazide_Diuretic"
+    },
+    {
+      "type": "Treatment",
+      "label": "Calcium Channel Blocker",
+      "id": "Calcium_Channel_Blocker"
+    },
+    {
+      "type": "Treatment",
+      "label": "Beta Blocker",
+      "id": "Beta_Blocker"
+    },
+    {
+      "type": "PatientFactor",
+      "label": "Pregnancy",
+      "id": "Pregnancy"
+    },
+    {
+      "type": "PatientFactor",
+      "label": "BilateralRenalArteryStenosis",
+      "id": "BilateralRenalArteryStenosis"
+    },
+    {
+      "type": "Guideline",
+      "label": "ACC AHA2023",
+      "id": "ACC_AHA2023"
+    },
+    {
+      "type": "Condition",
+      "label": "CAP",
+      "id": "CAP"
+    },
+    {
+      "type": "Symptom",
+      "label": "Cough",
+      "id": "Cough"
+    },
+    {
+      "type": "Symptom",
+      "label": "Fever",
+      "id": "Fever"
+    },
+    {
+      "type": "Symptom",
+      "label": "PleuriticChestPain",
+      "id": "PleuriticChestPain"
+    },
+    {
+      "type": "Symptom",
+      "label": "Dyspnea",
+      "id": "Dyspnea"
+    },
+    {
+      "type": "Treatment",
+      "label": "Amoxicillin",
+      "id": "Amoxicillin"
+    },
+    {
+      "type": "Treatment",
+      "label": "Doxycycline",
+      "id": "Doxycycline"
+    },
+    {
+      "type": "Treatment",
+      "label": "Azithromycin",
+      "id": "Azithromycin"
+    },
+    {
+      "type": "Treatment",
+      "label": "Ceftriaxone plus Azithromycin",
+      "id": "Ceftriaxone_plus_Azithromycin"
+    },
+    {
+      "type": "PatientFactor",
+      "label": "PenicillinAllergy",
+      "id": "PenicillinAllergy"
+    },
+    {
+      "type": "Guideline",
+      "label": "ATS IDSA2023",
+      "id": "ATS_IDSA2023"
+    }
+  ],
+  "edges": [
+    {
+      "relation": "HAS_SYMPTOM",
+      "line": "",
+      "source_guideline": "",
+      "notes": "Frequent urination due to high blood glucose",
+      "source": "T2DM",
+      "target": "Polyuria"
+    },
+    {
+      "relation": "HAS_SYMPTOM",
+      "line": "",
+      "source_guideline": "",
+      "notes": "Excessive thirst",
+      "source": "T2DM",
+      "target": "Polydipsia"
+    },
+    {
+      "relation": "HAS_SYMPTOM",
+      "line": "",
+      "source_guideline": "",
+      "notes": "Common but nonspecific",
+      "source": "T2DM",
+      "target": "Fatigue"
+    },
+    {
+      "relation": "HAS_SYMPTOM",
+      "line": "",
+      "source_guideline": "",
+      "notes": "Due to osmotic changes in the lens",
+      "source": "T2DM",
+      "target": "BlurredVision"
+    },
+    {
+      "relation": "TREATED_BY",
+      "line": "first",
+      "source_guideline": "ADA2024",
+      "notes": "Preferred initial therapy for most patients",
+      "source": "T2DM",
+      "target": "Metformin"
+    },
+    {
+      "relation": "TREATED_BY",
+      "line": "second",
+      "source_guideline": "ADA2024",
+      "notes": "Favored if additional CV or weight benefit needed",
+      "source": "T2DM",
+      "target": "GLP1_Agonist"
+    },
+    {
+      "relation": "TREATED_BY",
+      "line": "second",
+      "source_guideline": "ADA2024",
+      "notes": "Favored if heart failure or CKD present",
+      "source": "T2DM",
+      "target": "SGLT2_Inhibitor"
+    },
+    {
+      "relation": "TREATED_BY",
+      "line": "third",
+      "source_guideline": "ADA2024",
+      "notes": "Used when oral agents insufficient or HbA1c very high",
+      "source": "T2DM",
+      "target": "Insulin"
+    },
+    {
+      "relation": "CONTRAINDICATED_FOR",
+      "line": "",
+      "source_guideline": "ADA2024",
+      "notes": "Avoid if eGFR < 30; use caution 30-45",
+      "source": "Metformin",
+      "target": "RenalImpairment"
+    },
+    {
+      "relation": "RECOMMENDED_BY",
+      "line": "",
+      "source_guideline": "",
+      "notes": "American Diabetes Association Standards of Care 2024",
+      "source": "Metformin",
+      "target": "ADA2024"
+    },
+    {
+      "relation": "CONTRAINDICATED_FOR",
+      "line": "",
+      "source_guideline": "ADA2024",
+      "notes": "Increases risk of genital infections",
+      "source": "SGLT2_Inhibitor",
+      "target": "RecurrentUTI"
+    },
+    {
+      "relation": "HAS_SYMPTOM",
+      "line": "",
+      "source_guideline": "",
+      "notes": "Often asymptomatic; headache in severe cases",
+      "source": "Hypertension",
+      "target": "Headache"
+    },
+    {
+      "relation": "HAS_SYMPTOM",
+      "line": "",
+      "source_guideline": "",
+      "notes": "Nonspecific",
+      "source": "Hypertension",
+      "target": "Dizziness"
+    },
+    {
+      "relation": "TREATED_BY",
+      "line": "first",
+      "source_guideline": "ACC_AHA2023",
+      "notes": "Preferred first-line",
+      "source": "Hypertension",
+      "target": "ACE_Inhibitor"
+    },
+    {
+      "relation": "TREATED_BY",
+      "line": "first",
+      "source_guideline": "ACC_AHA2023",
+      "notes": "Preferred first-line",
+      "source": "Hypertension",
+      "target": "Thiazide_Diuretic"
+    },
+    {
+      "relation": "TREATED_BY",
+      "line": "first",
+      "source_guideline": "ACC_AHA2023",
+      "notes": "Alternative first-line agent",
+      "source": "Hypertension",
+      "target": "Calcium_Channel_Blocker"
+    },
+    {
+      "relation": "TREATED_BY",
+      "line": "second",
+      "source_guideline": "ACC_AHA2023",
+      "notes": "Not first-line unless compelling indication (e.g. post-MI)",
+      "source": "Hypertension",
+      "target": "Beta_Blocker"
+    },
+    {
+      "relation": "CONTRAINDICATED_FOR",
+      "line": "",
+      "source_guideline": "ACC_AHA2023",
+      "notes": "Teratogenic; avoid in pregnancy",
+      "source": "ACE_Inhibitor",
+      "target": "Pregnancy"
+    },
+    {
+      "relation": "CONTRAINDICATED_FOR",
+      "line": "",
+      "source_guideline": "ACC_AHA2023",
+      "notes": "Can precipitate acute kidney injury",
+      "source": "ACE_Inhibitor",
+      "target": "BilateralRenalArteryStenosis"
+    },
+    {
+      "relation": "RECOMMENDED_BY",
+      "line": "",
+      "source_guideline": "",
+      "notes": "ACC/AHA Hypertension Guideline 2023 update",
+      "source": "ACE_Inhibitor",
+      "target": "ACC_AHA2023"
+    },
+    {
+      "relation": "HAS_SYMPTOM",
+      "line": "",
+      "source_guideline": "",
+      "notes": "Often productive",
+      "source": "CAP",
+      "target": "Cough"
+    },
+    {
+      "relation": "HAS_SYMPTOM",
+      "line": "",
+      "source_guideline": "",
+      "notes": "Common presenting sign",
+      "source": "CAP",
+      "target": "Fever"
+    },
+    {
+      "relation": "HAS_SYMPTOM",
+      "line": "",
+      "source_guideline": "",
+      "notes": "Worsens with deep breathing",
+      "source": "CAP",
+      "target": "PleuriticChestPain"
+    },
+    {
+      "relation": "HAS_SYMPTOM",
+      "line": "",
+      "source_guideline": "",
+      "notes": "Shortness of breath",
+      "source": "CAP",
+      "target": "Dyspnea"
+    },
+    {
+      "relation": "TREATED_BY",
+      "line": "first",
+      "source_guideline": "ATS_IDSA2023",
+      "notes": "First-line for outpatient",
+      "source": "CAP",
+      "target": "Amoxicillin"
+    },
+    {
+      "relation": "TREATED_BY",
+      "line": "first",
+      "source_guideline": "ATS_IDSA2023",
+      "notes": "Alternative first-line outpatient option",
+      "source": "CAP",
+      "target": "Doxycycline"
+    },
+    {
+      "relation": "TREATED_BY",
+      "line": "second",
+      "source_guideline": "ATS_IDSA2023",
+      "notes": "Use limited by resistance patterns; combo therapy in some cases",
+      "source": "CAP",
+      "target": "Azithromycin"
+    },
+    {
+      "relation": "TREATED_BY",
+      "line": "first",
+      "source_guideline": "ATS_IDSA2023",
+      "notes": "First-line for inpatient",
+      "source": "CAP",
+      "target": "Ceftriaxone_plus_Azithromycin"
+    },
+    {
+      "relation": "CONTRAINDICATED_FOR",
+      "line": "",
+      "source_guideline": "ATS_IDSA2023",
+      "notes": "Use alternative agent class",
+      "source": "Amoxicillin",
+      "target": "PenicillinAllergy"
+    },
+    {
+      "relation": "RECOMMENDED_BY",
+      "line": "",
+      "source_guideline": "",
+      "notes": "ATS/IDSA Community-Acquired Pneumonia Guideline 2023",
+      "source": "Amoxicillin",
+      "target": "ATS_IDSA2023"
+    }
+  ]
+}

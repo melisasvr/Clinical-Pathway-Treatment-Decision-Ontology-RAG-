@@ -1,0 +1,31 @@
+condition,relation,target,target_type,line,source_guideline,notes
+T2DM,HAS_SYMPTOM,Polyuria,Symptom,,,Frequent urination due to high blood glucose
+T2DM,HAS_SYMPTOM,Polydipsia,Symptom,,,Excessive thirst
+T2DM,HAS_SYMPTOM,Fatigue,Symptom,,,Common but nonspecific
+T2DM,HAS_SYMPTOM,BlurredVision,Symptom,,,Due to osmotic changes in the lens
+T2DM,TREATED_BY,Metformin,Treatment,first,ADA2024,Preferred initial therapy for most patients
+T2DM,TREATED_BY,GLP1_Agonist,Treatment,second,ADA2024,Favored if additional CV or weight benefit needed
+T2DM,TREATED_BY,SGLT2_Inhibitor,Treatment,second,ADA2024,Favored if heart failure or CKD present
+T2DM,TREATED_BY,Insulin,Treatment,third,ADA2024,Used when oral agents insufficient or HbA1c very high
+Metformin,CONTRAINDICATED_FOR,RenalImpairment,PatientFactor,,ADA2024,Avoid if eGFR < 30; use caution 30-45
+Metformin,RECOMMENDED_BY,ADA2024,Guideline,,,American Diabetes Association Standards of Care 2024
+SGLT2_Inhibitor,CONTRAINDICATED_FOR,RecurrentUTI,PatientFactor,,ADA2024,Increases risk of genital infections
+Hypertension,HAS_SYMPTOM,Headache,Symptom,,,Often asymptomatic; headache in severe cases
+Hypertension,HAS_SYMPTOM,Dizziness,Symptom,,,Nonspecific
+Hypertension,TREATED_BY,ACE_Inhibitor,Treatment,first,ACC_AHA2023,Preferred first-line, especially with diabetes or CKD
+Hypertension,TREATED_BY,Thiazide_Diuretic,Treatment,first,ACC_AHA2023,Preferred first-line, especially in Black patients per guideline
+Hypertension,TREATED_BY,Calcium_Channel_Blocker,Treatment,first,ACC_AHA2023,Alternative first-line agent
+Hypertension,TREATED_BY,Beta_Blocker,Treatment,second,ACC_AHA2023,Not first-line unless compelling indication (e.g. post-MI)
+ACE_Inhibitor,CONTRAINDICATED_FOR,Pregnancy,PatientFactor,,ACC_AHA2023,Teratogenic; avoid in pregnancy
+ACE_Inhibitor,CONTRAINDICATED_FOR,BilateralRenalArteryStenosis,PatientFactor,,ACC_AHA2023,Can precipitate acute kidney injury
+ACE_Inhibitor,RECOMMENDED_BY,ACC_AHA2023,Guideline,,,ACC/AHA Hypertension Guideline 2023 update
+CAP,HAS_SYMPTOM,Cough,Symptom,,,Often productive
+CAP,HAS_SYMPTOM,Fever,Symptom,,,Common presenting sign
+CAP,HAS_SYMPTOM,PleuriticChestPain,Symptom,,,Worsens with deep breathing
+CAP,HAS_SYMPTOM,Dyspnea,Symptom,,,Shortness of breath
+CAP,TREATED_BY,Amoxicillin,Treatment,first,ATS_IDSA2023,First-line for outpatient, no comorbidities
+CAP,TREATED_BY,Doxycycline,Treatment,first,ATS_IDSA2023,Alternative first-line outpatient option
+CAP,TREATED_BY,Azithromycin,Treatment,second,ATS_IDSA2023,Use limited by resistance patterns; combo therapy in some cases
+CAP,TREATED_BY,Ceftriaxone_plus_Azithromycin,Treatment,first,ATS_IDSA2023,First-line for inpatient, non-ICU
+Amoxicillin,CONTRAINDICATED_FOR,PenicillinAllergy,PatientFactor,,ATS_IDSA2023,Use alternative agent class
+Amoxicillin,RECOMMENDED_BY,ATS_IDSA2023,Guideline,,,ATS/IDSA Community-Acquired Pneumonia Guideline 2023

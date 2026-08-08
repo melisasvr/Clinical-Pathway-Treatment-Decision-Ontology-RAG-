@@ -1,0 +1,12 @@
+# Core — lightweight, CPU-only, no large downloads
+networkx>=3.0
+scikit-learn>=1.3
+numpy>=1.24
+pandas>=2.0
+streamlit>=1.30
+
+# LLM generation (Groq free tier)
+groq>=0.9
+
+# Optional — semantic embeddings instead of TF-IDF (Phase 2 upgrade)
+# sentence-transformers>=2.2   # ~80MB model download on first use

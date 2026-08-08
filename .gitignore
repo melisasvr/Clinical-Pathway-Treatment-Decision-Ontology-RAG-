@@ -1,0 +1,48 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# --- Virtual environments ---
+venv/
+.venv/
+env/
+ENV/
+
+# --- Environment variables / secrets ---
+# NEVER commit API keys (e.g. GROQ_API_KEY, ANTHROPIC_API_KEY)
+.env
+.env.*
+*.key
+
+# --- IDE / editor ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Streamlit ---
+.streamlit/secrets.toml
+
+# --- Generated / cache files ---
+# graph.json is generated from ontology.csv by graph_builder.py.
+# Uncomment the line below if you'd rather regenerate it than commit it.
+# data/graph.json
+
+# --- Logs ---
+*.log
+
+# --- VScode ---
+.vscode/*
+  !.vscode/settings.json
